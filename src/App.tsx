@@ -863,7 +863,6 @@ function Skills() {
     'Next.js',
     'Tailwind CSS',
     'Node.js',
-    'Django',
     'REST APIs',
     'PostgreSQL',
     'MongoDB',
@@ -883,7 +882,7 @@ function Skills() {
     },
     {
       title: 'Backend',
-      items: ['Node.js', 'Django', 'REST APIs'],
+      items: ['Node.js', 'REST APIs'],
     },
     {
       title: 'Databases',
